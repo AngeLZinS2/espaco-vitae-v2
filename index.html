@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A Associação Espaço Vitae atua em Feira de Santana/BA promovendo apoio social integral e oportunidades para populações em vulnerabilidade.">
+    <title>Espaço Vitae</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icons (FontAwesome via CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.emailjs.com/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function(){
+            emailjs.init("-spxwSykj8ysS6bFy");
+        })();
+    </script>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="navbar-brand">
+                <img src="images/Screenshot2024-09-22152716.png" alt="Espaço Vitae Logo">
+            </a>
+            
+            <div class="menu-toggle">
+                <span></span><span></span><span></span>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#missao">Missão</a></li>
+                <li><a href="#numeros">Impacto</a></li>
+                <li><a href="#valores">Valores</a></li>
+                <li><a href="#equipe">Equipe</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container hero-content">
+            <h1>Espaço Vitae</h1>
+            <p>Promovendo o bem-estar e a dignidade de crianças, adolescentes, adultos e idosos em situação de vulnerabilidade com amor e transparência.</p>
+            <div class="hero-buttons">
+                <a href="#missao" class="btn-outline">Nossa Missão</a>
+                <a href="#doacoes" class="btn-primary">Fazer Doação <i class="fa-solid fa-heart" style="margin-left:8px;"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section id="missao" class="section-padding">
+        <div class="container">
+            <div class="section-title hidden-element">
+                <h2>Nossa Missão & Visão</h2>
+                <p>Criar oportunidades para que todos os indivíduos possam viver com qualidade, respeito e autonomia ao longo de toda a vida, sendo referência em apoio social integral e transformando realidades.</p>
+            </div>
+            
+            <div class="mission-grid">
+                <div class="mission-card hidden-element">
+                    <div class="mission-icon"><i class="fa-solid fa-leaf fa-2x"></i></div>
+                    <h4>Deixe um Legado</h4>
+                    <p>Transforme sua compaixão em um legado duradouro. Faça parte de algo maior e deixe sua marca no mundo auxiliando futuras gerações.</p>
+                </div>
+                <div class="mission-card hidden-element">
+                    <div class="mission-icon"><i class="fa-solid fa-hand-holding-heart fa-2x"></i></div>
+                    <h4>Faça Doação</h4>
+                    <p>Cada doação conta! Sua generosidade ajuda a melhorar vidas e oferece oportunidades concretas para quem mais precisa.</p>
+                </div>
+                <div class="mission-card hidden-element">
+                    <div class="mission-icon"><i class="fa-solid fa-bullhorn fa-2x"></i></div>
+                    <h4>Seja um Fundraiser</h4>
+                    <p>Ajude-nos a espalhar nossa mensagem! Multiplique o impacto de nossa missão mobilizando sua própria rede de contatos.</p>
+                </div>
+                <div class="mission-card hidden-element">
+                    <div class="mission-icon"><i class="fa-solid fa-users fa-2x"></i></div>
+                    <h4>Seja Voluntário</h4>
+                    <p>Doe seu tempo e talento para fazer a diferença. Ser voluntário é uma forma poderosa de contribuir diretamente com quem precisa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doações CTA (Mid Section) -->
+    <section id="doacoes" class="section-padding" style="background:var(--surface);">
+        <div class="container">
+            <div class="contact-wrapper" style="align-items: center;">
+                <div class="contact-info hidden-element" style="background:var(--primary); padding: 3rem; border-radius: var(--radius-lg);">
+                    <h3 style="margin-bottom:1rem;">Cada Momento Conta!</h3>
+                    <p style="margin-bottom:2rem; font-size: 1.1rem; opacity:0.9;">Juntos, podemos transformar vidas! Avalie seu impacto; sua doação não é apenas um ato de solidariedade, mas um passo em direção a um mundo mais justo, onde todos têm oportunidades de prosperar.<br><br>Seja parte dessa mudança! Doe hoje e ajude a espalhar esperança.</p>
+                    <a href="#contato" class="btn-primary" style="background:#fff; color:var(--primary); border:none;">Doar Agora</a>
+                </div>
+                <div class="hidden-element" style="text-align:center;">
+                    <img src="images/conribua.jpeg" alt="Doe para o Espaço Vitae" style="border-radius: var(--radius-lg); max-height:450px; width: 100%; object-fit:cover; box-shadow: var(--glass-shadow);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="numeros" class="stats hidden-element">
+        <div class="container">
+            <div class="stat-item">
+                <div class="stat-number" data-target="30">0</div>
+                <div class="stat-label">Voluntários</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="12">0</div>
+                <div class="stat-label">Projetos Ativos</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="9">0</div>
+                <div class="stat-label">Cursos Ofertados</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="9">0</div>
+                <div class="stat-label">Milhares de Atendimentos</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Valores Section -->
+    <section id="valores" class="section-padding">
+        <div class="container">
+            <div class="section-title hidden-element">
+                <h2>Nossos Valores</h2>
+                <p>Princípios que guiam nossas ações e ratificam o nosso compromisso inabalável com a sociedade.</p>
+            </div>
+            
+            <div class="values-grid">
+                <div class="value-item hidden-element">
+                    <div class="value-icon"><i class="fa-solid fa-hands-holding-child"></i></div>
+                    <div>
+                        <h4 class="mb-1">Serviço além do eu</h4>
+                        <p class="text-muted">Nosso compromisso vai além das necessidades próprias; servimos ao próximo para fortalecer a comunidade.</p>
+                    </div>
+                </div>
+                <div class="value-item hidden-element">
+                    <div class="value-icon"><i class="fa-solid fa-seedling"></i></div>
+                    <div>
+                        <h4 class="mb-1">Sustentabilidade</h4>
+                        <p class="text-muted">Trabalhamos com um olhar no presente e outro nas próximas gerações através de práticas sustentáveis.</p>
+                    </div>
+                </div>
+                <div class="value-item hidden-element">
+                    <div class="value-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <div>
+                        <h4 class="mb-1">Empoderamento</h4>
+                        <p class="text-muted">Capacitamos indivíduos para serem os protagonistas únicos e ativos de suas próprias histórias de superação.</p>
+                    </div>
+                </div>
+                <div class="value-item hidden-element">
+                    <div class="value-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div>
+                        <h4 class="mb-1">Integridade</h4>
+                        <p class="text-muted">Agimos com total transparência e uma conduta inquebrantável em todas as nossas ações.</p>
+                    </div>
+                </div>
+                <div class="value-item hidden-element">
+                    <div class="value-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+                    <div>
+                        <h4 class="mb-1">Responsabilidade</h4>
+                        <p class="text-muted">Nossas decisões são sempre tomadas com consciência dos fortes impactos na sociedade e meio ambiente.</p>
+                    </div>
+                </div>
+                <div class="value-item hidden-element">
+                    <div class="value-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    <div>
+                        <h4 class="mb-1">Transparência</h4>
+                        <p class="text-muted">A base da confiança: prestamos contas de cada pequeno passo de forma pública para gerar impacto positivo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cursos -->
+    <section id="cursos" class="section-padding" style="background:var(--surface);">
+        <div class="container">
+            <div class="section-title hidden-element">
+                <h2>Cursos Profissionalizantes</h2>
+                <p>Nossos cursos visam capacitar indivíduos para o mercado de trabalho local e gerar oportunidades sustentáveis.</p>
+            </div>
+            
+            <div class="cards-grid">
+                <div class="service-card hidden-element">
+                    <div class="service-img-wrap"><img src="images/Curso de cabeleiro .jpg" alt="Cabeleireiro"></div>
+                    <div class="service-info"><h4>Cabeleireiro</h4></div>
+                </div>
+                <div class="service-card hidden-element">
+                    <div class="service-img-wrap"><img src="images/curso de barbeiro.jpg" alt="Barbeiro"></div>
+                    <div class="service-info"><h4>Barbeiro</h4></div>
+                </div>
+                <div class="service-card hidden-element">
+                    <div class="service-img-wrap"><img src="images/curso de bordado .jpg" alt="Bordado"></div>
+                    <div class="service-info"><h4>Bordado</h4></div>
+                </div>
+                <div class="service-card hidden-element">
+                    <div class="service-img-wrap"><img src="images/curso de depilação.jpg" alt="Depilação"></div>
+                    <div class="service-info"><h4>Depilação</h4></div>
+                </div>
+                <div class="service-card hidden-element">
+                    <div class="service-img-wrap"><img src="images/Curso de eletricista.jpg" alt="Eletricista"></div>
+                    <div class="service-info"><h4>Eletricista</h4></div>
+                </div>
+                <div class="service-card hidden-element">
+                    <div class="service-img-wrap"><img src="images/Curso de maquiagem.jpg" alt="Maquiagem"></div>
+                    <div class="service-info"><h4>Maquiagem</h4></div>
+                </div>
+                <div class="service-card hidden-element">
+                    <div class="service-img-wrap"><img src="images/curso de paisagismo.jpg" alt="Paisagismo"></div>
+                    <div class="service-info"><h4>Paisagismo</h4></div>
+                </div>
+                <div class="service-card hidden-element">
+                    <div class="service-img-wrap"><img src="images/curso de salgados.jpg" alt="Salgados"></div>
+                    <div class="service-info"><h4>Salgados</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Atendimentos -->
+    <section id="atendimentos" class="section-padding">
+        <div class="container">
+            <div class="section-title hidden-element">
+                <h2>Serviços e Atendimentos</h2>
+                <p>Oferecemos suporte direto e gratuito à comunidade através de nossos serviços especializados de amparo e saúde.</p>
+            </div>
+            
+            <div class="cards-grid">
+                <div class="service-card hidden-element">
+                    <div class="service-img-wrap"><img src="images/Assistencia social.jpg" alt="Assistência Social"></div>
+                    <div class="service-info"><h4>Assistência Social</h4></div>
+                </div>
+                <div class="service-card hidden-element">
+                    <div class="service-img-wrap"><img src="images/Clinicogeral.jpg" alt="Clínico Geral"></div>
+                    <div class="service-info"><h4>Clínico Geral</h4></div>
+                </div>
+                <div class="service-card hidden-element">
+                    <div class="service-img-wrap"><img src="images/atendimento clinico.jpg" alt="Atendimento Clínico"></div>
+                    <div class="service-info"><h4>Atendimento Clínico</h4></div>
+                </div>
+                <div class="service-card hidden-element">
+                    <div class="service-img-wrap"><img src="images/atendimento juridico.jpg" alt="Atendimento Jurídico"></div>
+                    <div class="service-info"><h4>Atendimento Jurídico</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery / Projetos -->
+    <section class="section-padding" style="background:var(--surface);">
+        <div class="container">
+            <div class="section-title hidden-element">
+                <h2>Galeria de Ações</h2>
+                <p>Um pequeno registro das nossas últimas atividades e projetos no dia a dia da comunidade local.</p>
+            </div>
+            <div class="carousel-wrapper hidden-element">
+                <button class="carousel-btn prev-btn" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                <div class="gallery-track">
+                    <div class="gallery-item"><img src="images/Galeria1.jpg" alt="Cursos e Atendimentos"></div>
+                    <div class="gallery-item"><img src="images/Galeria2.jpg" alt="Cursos e Atendimentos"></div>
+                    <div class="gallery-item"><img src="images/Galeria3.jpg" alt="Cursos e Atendimentos"></div>
+                    <div class="gallery-item"><img src="images/galeria4.jpeg" alt="Cursos e Atendimentos"></div>
+                    <div class="gallery-item"><img src="images/galeria5.jpeg" alt="Cursos e Atendimentos"></div>
+                    <div class="gallery-item"><img src="images/galeria6.jpeg" alt="Cursos e Atendimentos"></div>
+                    <div class="gallery-item"><img src="images/galeria7.jpeg" alt="Cursos e Atendimentos"></div>
+                    <div class="gallery-item"><img src="images/galeria8.jpeg" alt="Cursos e Atendimentos"></div>
+                    <div class="gallery-item"><img src="images/galeria9.jpeg" alt="Cursos e Atendimentos"></div>
+                    <div class="gallery-item"><img src="images/galeria10.jpeg" alt="Cursos e Atendimentos"></div>
+                    <div class="gallery-item"><img src="images/galeria11.jpeg" alt="Cursos e Atendimentos"></div>
+                </div>
+                <button class="carousel-btn next-btn" aria-label="Próximo"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section id="equipe" class="section-padding">
+        <div class="container">
+            <div class="section-title hidden-element">
+                <h2>Conheça Nossa Equipe</h2>
+                <p>O coração do Espaço Vitae. Pessoas íntegras e engajadas com o nosso sucesso e desenvolvimento social.</p>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-card hidden-element">
+                    <div class="team-img-wrap">
+                        <img src="images/Ubirajara ribeiro.jpeg" alt="Fundador">
+                    </div>
+                    <div class="team-role">Fundador</div>
+                    <div class="team-name">Ubirajara Ribeiro</div>
+                </div>
+                <div class="team-card hidden-element">
+                    <div class="team-img-wrap">
+                        <img src="images/Solange Gonçalves.jpeg" alt="Presidente">
+                    </div>
+                    <div class="team-role">Presidente</div>
+                    <div class="team-name">Solange Gonçalves</div>
+                </div>
+                <div class="team-card hidden-element">
+                    <div class="team-img-wrap">
+                        <img src="images/Iracema ribeiro.png" alt="Vice-Presidente">
+                    </div>
+                    <div class="team-role">Vice-Presidente</div>
+                    <div class="team-name">Iracema Ribeiro</div>
+                </div>
+                <div class="team-card hidden-element">
+                    <div class="team-img-wrap">
+                        <img src="images/Lucimara silva.jpeg" alt="Secretária">
+                    </div>
+                    <div class="team-role">Secretária</div>
+                    <div class="team-name">Lucimara Silva</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section id="contato" class="section-padding" style="background:var(--surface);">
+        <div class="container">
+            <div class="section-title hidden-element">
+                <h2>Fale Conosco</h2>
+                <p>Entre em contato para saber mais sobre nossos projetos ou como se voluntariar. Estamos sempre ouvindo.</p>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info hidden-element">
+                    <h3>Informações</h3>
+                    <ul class="contact-details">
+                        <li><i class="fa-solid fa-phone"></i> (75) 3622-0598</li>
+                        <li><i class="fa-brands fa-whatsapp"></i> <a href="https://api.whatsapp.com/send/?phone=5575998616498" target="_blank">(75) 99861-6498</a></li>
+                        <li><i class="fa-solid fa-location-dot"></i> Rua Gen. Mendes Pereira, 177 - Ponto Central, Feira de Santana - BA</li>
+                    </ul>
+                    
+                    <h4 style="margin-top: 3rem; margin-bottom: 1rem;">Redes Sociais</h4>
+                    <div style="display:flex; gap:1rem;">
+                        <a href="https://www.facebook.com/ongespacovitae" target="_blank" style="color:#fff; font-size:2rem;"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/assespacovitae/" target="_blank" style="color:#fff; font-size:2rem;"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-side hidden-element">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="from_name" class="form-control" placeholder="Seu nome completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="user_email" class="form-control" placeholder="Seu E-mail (ex: nome@email.com)" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" class="form-control" placeholder="Descreva sua dúvida, sugestão ou intenção de voluntariado..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" style="width:100%; border:none; padding: 1rem;">Enviar Mensagem <i class="fa-regular fa-paper-plane" style="margin-left: 8px;"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="map-container hidden-element">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3898.916741837828!2d-38.9471993!3d-12.253913400000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7143782f52cebfb%3A0x754b62c194b704dc!2sR.%20Gen.%20Mendes%20Pereira%2C%20177%20-%20Ponto%20Central%2C%20Feira%20de%20Santana%20-%20BA%2C%2044075-355!5e0!3m2!1spt-BR!2sbr!4v1726870924453!5m2!1spt-BR!2sbr" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Associação Espaço Vitae. Todos os direitos reservados.<br><span style="opacity: 0.6; font-size: 0.9em;">Site created by <a href="https://github.com/AngeLZinS2" target="_blank" style="color: var(--secondary); text-decoration: underline; font-weight: bold;">Angelo Neri</a>.</span></p>
+        </div>
+    </footer>
+
+    <!-- Image Lightbox Modal -->
+    <div id="image-modal" class="lightbox-modal">
+        <span class="close-modal" aria-label="Fechar">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="Imagem Expandida">
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
